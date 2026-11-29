@@ -1,0 +1,5 @@
+print("Learn Python")
+print("Module 8")
+print()
+print("I am learning", "Python programming language", sep=" - ")
+print("I am willing to study Python", end=" ")
