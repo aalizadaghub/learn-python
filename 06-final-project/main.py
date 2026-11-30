@@ -21,6 +21,7 @@ while True:
             else:
                 print("Result:", a / b)   
     elif choice == "5":
-        print("Exit")
+        break
 else:
     print("Invalid option")
+print("End of program")
