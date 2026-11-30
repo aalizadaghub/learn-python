@@ -19,7 +19,7 @@ if choice == "1" or choice == "2" or choice == "3" or choice == "4":
             print("Division by zero")
         else:
             print("Result:", a / b)   
-elif choice == "0":
+elif choice == "5":
     print("Exit")
 else:
     print("Invalid option")
