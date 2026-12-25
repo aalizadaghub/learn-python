@@ -1,0 +1,4 @@
+criteria = {"positive_cents": True, "repeat_menu": True, "persistent_data": True}
+increments = ["P01", "P02", "P03", "P04", "P05", "P06"]
+print(len(criteria), len(increments))
+print(all(criteria.values()))
