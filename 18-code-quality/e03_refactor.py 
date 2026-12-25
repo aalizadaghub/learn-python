@@ -1,8 +1,17 @@
-def convert(n):
-    return n * 3 + 1
+def convert(number):
+    """Convert a number using the 3n + 1 formula."""
+    result = number * 3 + 1
+    return result
 
 
-for n, expected in [(0, 1), (2, 7), (4, 13)]:
-    assert convert(n) == expected
+test_cases = [
+    (0, 1),
+    (2, 7),
+    (4, 13)
+]
+
+for number, expected in test_cases:
+    assert convert(number) == expected
+
 print(convert(2))
 print(convert(4))
