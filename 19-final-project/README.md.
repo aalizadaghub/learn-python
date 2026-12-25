@@ -1,4 +1,5 @@
-criteria = {"positive_cents": True, "repeat_menu": True, "persistent_data": True}
-increments = ["P01", "P02", "P03", "P04", "P05", "P06"]
-print(len(criteria), len(increments))
-print(all(criteria.values()))
+required = ["run", "format", "tests", "limitations", "history"]
+readme_sections = {"run", "format", "tests", "limitations", "history"}
+missing = [section for section in required if section not in readme_sections]
+print(len(missing))
+print("P01-P06"
