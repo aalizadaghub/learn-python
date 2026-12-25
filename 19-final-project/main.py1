@@ -1,0 +1,19 @@
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+
+def save(path, expenses):
+    with open(path, "w", encoding="utf-8") as file:
+        for amount in expenses:
+            file.write(f"{amount}\n")
+
+
+def load(path):
+    with open(path, encoding="utf-8") as file:
+        return [int(line) for line in file if line.strip()]
+
+
+with TemporaryDirectory() as folder:
+    path = Path(folder) / "demo.txt"
+    save(path, [100, 250, 50])
+    print(sum(load(path)))
